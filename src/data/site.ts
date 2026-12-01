@@ -21,6 +21,13 @@ export const nav = [
 export const experience = [
   {
     company: "Blue Origin",
+    role: "Incoming Test Engineering Intern",
+    period: "Summer 2027",
+    description:
+      "Returning to Blue Origin for a summer internship in test engineering.",
+  },
+  {
+    company: "Blue Origin",
     role: "Electrical Systems Intern",
     period: "January 2026 - April 2026",
     description:
