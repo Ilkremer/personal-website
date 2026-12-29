@@ -89,11 +89,11 @@ export const currentFocus = [
     tags: ["Debian Linux", "Networking", "Cluster Management", "Distributed Computing"],
   },
   {
-    title: "ECE 1111 · Engineering Computation",
-    status: "Coursework · In progress",
+    title: "Project TARS · AI Agent Orchestration",
+    status: "Personal project · In progress",
     description:
-      "Building a foundation in engineering computation through UNIX/Linux, Bash scripting, Python, C/C++, and microcontroller programming. Coursework has progressed from programming environments and basic algorithms to understanding program execution, memory, and modular software design. Applying these concepts to introductory numerical computation, signal processing, and hardware interfacing while developing the skills to build, test, and maintain software for computational problems and physical systems.",
-    tags: ["UNIX/Linux & Bash", "Python & C/C++", "Microcontrollers", "Numerical Computation", "Signal Processing"],
+      "Developing a distributed AI agent orchestration system hosted on my Unix compute cluster. The system is designed around a central coordinating agent that delegates tasks to specialized agents responsible for infrastructure monitoring, software development, and physical hardware interaction. Current development focuses on agent communication, controlled task execution, and integrating external systems, including 3D printers, through APIs. The long-term goal is a unified, voice-enabled interface for managing computational and physical systems.",
+    tags: ["Multi-Agent Systems", "Python", "Linux", "Docker", "REST APIs", "Hardware Integration"],
   },
 ];
 
