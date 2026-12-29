@@ -83,10 +83,10 @@ export const engineeringWork = [
 export const currentFocus = [
   {
     title: "Unix Compute Cluster",
-    status: "Primary focus · In progress",
+    status: "Infrastructure · In progress",
     description:
-      "Building a small Linux compute cluster from repurposed desktop hardware to develop practical experience with system administration, networking, and distributed computing. Current work centers on the cluster hardware and network setup, with node automation, SLURM scheduling, MPI applications, and benchmarking planned next.",
-    tags: ["Debian Linux", "Networking", "Cluster Management", "Distributed Computing"],
+      "Built a four-node Debian Linux cluster from repurposed desktop hardware, with a dedicated Raspberry Pi CM4 running OpenWrt as the network gateway. The cluster now serves as the underlying infrastructure for Project TARS, supporting distributed task execution, containerized workloads, and automated infrastructure monitoring. Current development focuses on resource management, network reliability, and expanding the cluster’s capabilities to support additional specialized AI agents and parallel computing applications.",
+    tags: ["Debian Linux", "Docker", "OpenWrt", "Tailscale", "Networking", "Distributed Computing"],
   },
   {
     title: "Project TARS · AI Agent Orchestration",
